@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Road icon">
+  <defs>
+    <linearGradient id="road" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#6c5ce7"/>
+      <stop offset="1" stop-color="#74b9ff"/>
+    </linearGradient>
+  </defs>
+  <path d="M34 118 50 12h28l16 106z" fill="url(#road)"/>
+  <path d="M62 26h4v14h-4zM62 48h4v14h-4zM62 70h4v14h-4zM62 92h4v14h-4z" fill="#fff"/>
+  <circle cx="18" cy="20" r="8" fill="#ff6b9d" opacity=".8"/>
+  <circle cx="108" cy="30" r="6" fill="#ff9f43" opacity=".85"/>
+</svg>

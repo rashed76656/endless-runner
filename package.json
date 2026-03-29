@@ -1,0 +1,14 @@
+{
+  "name": "candy-world-runner",
+  "version": "1.0.0",
+  "description": "A 3D endless runner game with Firebase integration",
+  "main": "candy-world-runner.html",
+  "scripts": {
+    "dev": "python -m http.server 8000",
+    "build": "echo 'Static site, no build needed'",
+    "start": "npm run dev"
+  },
+  "keywords": ["game", "three.js", "firebase", "runner"],
+  "author": "",
+  "license": "ISC"
+}

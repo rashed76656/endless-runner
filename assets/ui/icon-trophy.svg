@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Trophy icon">
+  <defs>
+    <linearGradient id="gold" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#ffe066"/>
+      <stop offset="1" stop-color="#ff9f43"/>
+    </linearGradient>
+  </defs>
+  <path d="M38 18h52v20c0 20-12 34-26 34S38 58 38 38z" fill="url(#gold)"/>
+  <path d="M32 26H18c0 20 10 30 22 30" fill="none" stroke="#ffcf59" stroke-width="8" stroke-linecap="round"/>
+  <path d="M96 26h14c0 20-10 30-22 30" fill="none" stroke="#ffcf59" stroke-width="8" stroke-linecap="round"/>
+  <rect x="54" y="72" width="20" height="20" rx="6" fill="#d69531"/>
+  <rect x="40" y="90" width="48" height="16" rx="8" fill="#6c5ce7"/>
+</svg>
